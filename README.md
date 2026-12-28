@@ -16,13 +16,13 @@ I contributed the [multimodal semantic search example](https://github.com/google
 
 A research assistant for searching papers and checking answers against quoted passages. I combined BM25 and BGE embeddings with reciprocal rank fusion and MiniLM reranking. In a repeat evaluation on 198 QASPER development questions, single-paper Recall@10 rose from 0.707 to 0.757. The improvement across multiple papers was less certain. [Experiment design and results](https://github.com/NaveenKumarG-dev/ReSearchX/blob/main/RELIABILITY_IMPROVEMENTS.md)
 
-### [Plastic Ledger](https://www.naveen-kumar.dev/work/plastic-ledger) · Satellite imagery
+### [Plastic Ledger](https://github.com/NaveenKumarG-dev/Plastic-Ledger) · Satellite imagery
 
-I worked on the data pipeline, segmentation model and backend for detecting marine debris in Sentinel-2 imagery. On annotated pixels across 359 MARIDA test patches, spectral refinement raised debris IoU from 0.484 to 0.822. The debris label alone cannot establish what material was detected.
+I worked on the data pipeline, segmentation model and backend for detecting marine debris in Sentinel-2 imagery. On annotated pixels across 359 MARIDA test patches, spectral refinement raised debris IoU from 0.484 to 0.822. The debris label alone cannot establish what material was detected. [Project walkthrough](https://www.naveen-kumar.dev/work/plastic-ledger)
 
-### [PYROSENTINEL](https://github.com/NaveenKumarG-dev/PyroSentinal) · Wildfire forecasting
+### [PYROSENTINEL](https://github.com/NaveenKumarG-dev/PyroSentinel) · Wildfire forecasting
 
-A wildfire forecasting and response simulator. In a comparison across 53 historical wildfires, the hybrid forecast improved probability estimates over the physics baseline, while the baseline had higher average spatial overlap. [Paired evaluation results](https://github.com/NaveenKumarG-dev/PyroSentinal/blob/main/reports/phase_8_1/react_pairs_2014.csv)
+A wildfire forecasting and response simulator. In a comparison across 53 historical wildfires, the hybrid forecast improved probability estimates over the physics baseline, while the baseline had higher average spatial overlap. [Paired evaluation results](https://github.com/NaveenKumarG-dev/PyroSentinel/blob/main/reports/phase_8_1/react_pairs_2014.csv)
 
 ## More work
 
